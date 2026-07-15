@@ -1,0 +1,19 @@
+{
+	"compatibility_date": "2026-06-01",
+	"compatibility_flags": ["global_fetch_strictly_public"],
+	"name": "ace-website",
+	"main": "@astrojs/cloudflare/entrypoints/server",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "2961b6ef4d2649c49755bc386be72fad"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}

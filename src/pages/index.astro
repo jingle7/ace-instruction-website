@@ -1,0 +1,642 @@
+---
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>ACE Instruction | ACT Prep & Math Tutoring in Toledo, OH</title>
+  <meta name="description" content="One-on-one ACT prep and math &amp; science tutoring from James Ingle — a perfect-36 ACT scorer and MIT student. In-person in the Toledo, OH area or online." />
+  <meta name="keywords" content="ACT prep, ACT tutoring, math tutoring, science tutoring, test prep, Toledo Ohio tutor, Holland Ohio, calculus tutor, online tutoring, ACE Instruction, James Ingle" />
+  <meta name="author" content="James Ingle" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://aceinstruction.com/" />
+  <meta name="theme-color" content="#B31B1B" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+  <!-- Open Graph (Facebook, LinkedIn, iMessage) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ACE Instruction" />
+  <meta property="og:title" content="ACE Instruction | ACT Prep & Math Tutoring in Toledo, OH" />
+  <meta property="og:description" content="One-on-one ACT prep and math &amp; science tutoring from James Ingle — a perfect-36 ACT scorer and MIT student. In-person in the Toledo, OH area or online." />
+  <meta property="og:url" content="https://aceinstruction.com/" />
+  <meta property="og:image" content="https://aceinstruction.com/bootcamp-flyer.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="600" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ACE Instruction | ACT Prep & Math Tutoring in Toledo, OH" />
+  <meta name="twitter:description" content="One-on-one ACT prep and math &amp; science tutoring from James Ingle — a perfect-36 ACT scorer and MIT student. In-person in Toledo, OH or online." />
+  <meta name="twitter:image" content="https://aceinstruction.com/bootcamp-flyer.png" />
+
+  <!-- Structured data: the business -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "ACE Instruction",
+    "url": "https://aceinstruction.com/",
+    "logo": "https://aceinstruction.com/ace-logo.png",
+    "description": "Academic tutoring and ACT/SAT test prep by James Ingle — a perfect-36 ACT scorer and MIT student. Serving the Toledo, OH area in person and students everywhere online.",
+    "email": "jingle@mit.edu",
+    "telephone": "+1-567-284-4828",
+    "areaServed": [
+      { "@type": "City", "name": "Toledo", "containedInPlace": { "@type": "State", "name": "Ohio" } },
+      { "@type": "City", "name": "Holland", "containedInPlace": { "@type": "State", "name": "Ohio" } }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "James Ingle",
+      "jobTitle": "Tutor",
+      "alumniOf": "Massachusetts Institute of Technology",
+      "sameAs": "https://www.linkedin.com/in/james-ingle/"
+    },
+    "sameAs": ["https://www.linkedin.com/in/james-ingle/"]
+  })} />
+
+  <!-- Structured data: the ACT Boot Camp event -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "2-Day ACT Boot Camp",
+    "description": "An intensive, in-person ACT boot camp for rising juniors and seniors — testing strategy, a full-length practice test, and targeted review across every section. Hosted with Prosperity Prep.",
+    "startDate": "2026-07-01T12:00:00-04:00",
+    "endDate": "2026-07-02T15:30:00-04:00",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Holland Library, Room A",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1032 S. McCord Road",
+        "addressLocality": "Holland",
+        "addressRegion": "OH",
+        "postalCode": "43528",
+        "addressCountry": "US"
+      }
+    },
+    "organizer": { "@type": "Organization", "name": "ACE Instruction", "url": "https://aceinstruction.com/" },
+    "offers": {
+      "@type": "Offer",
+      "price": "75",
+      "priceCurrency": "USD",
+      "description": "$75 per day (1-Day) or $150 (2-Day)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf6p6M8kxBkAMXXFnbeLbF0FwymJUc-51aykzC8V1WD92SwkA/viewform",
+      "availability": "https://schema.org/InStock",
+      "validThrough": "2026-06-24"
+    }
+  })} />
+</head>
+
+<body class="bg-paper text-ink" style="font-family:var(--font-sans);">
+
+<!-- ════════════════════════════════════════════ NAV -->
+<nav class="fixed top-0 inset-x-0 z-50 bg-paper border-b border-rule">
+  <div class="px-5 lg:px-10 h-[52px] flex items-center justify-between max-w-screen-2xl mx-auto">
+
+    <a href="#" class="hover:opacity-75 transition-opacity duration-150">
+      <img src="/ace-logo.png" alt="ACE Instruction" style="height:38px;width:auto;" />
+    </a>
+
+    <div class="hidden md:flex items-center gap-8"
+         style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+      <a href="#bootcamp" class="text-red hover:opacity-70 transition-opacity">Boot Camp</a>
+      <a href="#about"    class="hover:text-ink transition-colors">About</a>
+      <a href="#services" class="hover:text-ink transition-colors">Services</a>
+      <a href="#apply"    class="hover:text-ink transition-colors">Apply</a>
+    </div>
+
+    <a href="#apply"
+       class="bg-red text-paper hover:opacity-80 transition-opacity px-4 py-1.5"
+       style="font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;">
+      Apply
+    </a>
+
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════ HERO -->
+<section class="relative min-h-[100svh] pt-[52px] flex flex-col overflow-hidden"
+         style="background-image:url('/hero-bg.jpg');background-size:cover;background-position:center;background-color:#12100A;">
+
+  <!-- Dark overlay — deepens as it nears the bottom panel -->
+  <div class="absolute inset-0 pointer-events-none"
+       style="background:linear-gradient(to bottom, rgba(8,7,4,0.55) 0%, rgba(8,7,4,0.50) 55%, rgba(8,7,4,0.72) 100%);"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 flex flex-col flex-1">
+
+    <!-- Context bar -->
+    <div class="px-5 lg:px-10 py-3 flex items-center justify-between"
+         style="border-bottom:1px solid rgba(255,255,255,0.1);">
+      <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(237,234,224,0.55);">
+        ACE Instruction <span class="hidden sm:inline">&nbsp;·&nbsp; Academic Tutoring &amp; Test Prep</span>
+      </span>
+      <span class="hidden sm:inline" style="font-size:0.62rem;letter-spacing:0.18em;color:rgba(237,234,224,0.35);">
+        Est. 2024
+      </span>
+    </div>
+
+    <!-- Logo stamp bottom-right -->
+    <div class="flex-1 flex items-end justify-end px-2 pb-2">
+      <img src="/ace-logo-white.png" alt="ACE Instruction"
+           style="height:clamp(160px,38vw,365px);width:auto;opacity:0.93;filter:drop-shadow(0 4px 20px rgba(0,0,0,0.5));transform:translate(-20px, 12px);" />
+    </div>
+
+    <!-- Bottom panel: frosted dark strip -->
+    <div style="border-top:1px solid rgba(255,255,255,0.08);background:rgba(6,5,3,0.52);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);">
+
+      <!-- Name row -->
+      <div class="px-5 lg:px-10 py-4 flex items-baseline justify-between gap-6 flex-wrap"
+           style="border-bottom:1px solid rgba(255,255,255,0.08);">
+        <div>
+          <h1 style="font-size:clamp(1.5rem,4vw,2.75rem);font-weight:700;letter-spacing:-0.025em;line-height:1;color:var(--color-paper);">
+            ACE Instruction
+          </h1>
+          <div style="font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(237,234,224,0.4);margin-top:5px;">
+          
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA row -->
+      <div class="px-5 lg:px-10 py-5 flex items-center gap-4 flex-wrap justify-between">
+        <div class="flex items-center gap-4 flex-wrap">
+          <a href="#apply"
+             class="bg-red hover:opacity-85 transition-opacity duration-200 px-7 py-3"
+             style="font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-paper);">
+            Apply to Work Together
+          </a>
+          <a href="#services"
+             class="hover:opacity-100 transition-opacity duration-150 px-7 py-3"
+             style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(237,234,224,0.55);border:1px solid rgba(255,255,255,0.18);opacity:0.85;">
+            See Services
+          </a>
+        </div>
+        <span class="hidden lg:block"
+              style="font-size:0.62rem;letter-spacing:0.12em;color:rgba(237,234,224,0.3);">
+          Limited spots available each month
+        </span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ FEATURED EVENT -->
+<section id="bootcamp" class="border-b border-rule" style="background:var(--color-ink);">
+  <div class="px-5 lg:px-10 py-3 border-b flex items-center justify-between"
+       style="border-color:rgba(255,255,255,0.12);">
+    <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(237,234,224,0.55);">Upcoming Event</span>
+    <span class="text-red" style="font-size:0.62rem;letter-spacing:0.1em;font-weight:700;text-transform:uppercase;">Registration open</span>
+  </div>
+
+  <div class="px-5 lg:px-10 py-12 lg:py-16 grid lg:grid-cols-[1.4fr_1fr] gap-10 lg:gap-16 items-center max-w-screen-xl">
+
+    <!-- Flyer -->
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6p6M8kxBkAMXXFnbeLbF0FwymJUc-51aykzC8V1WD92SwkA/viewform"
+       target="_blank" rel="noopener"
+       class="block hover:opacity-95 transition-opacity duration-200">
+      <img src="/bootcamp-flyer.png" alt="2-Day ACT Boot Camp — July 1 & 2, 2026, Holland Library"
+           class="w-full h-auto"
+           style="border:1px solid rgba(255,255,255,0.12);" />
+    </a>
+
+    <!-- Detail / CTA -->
+    <div>
+      <h2 class="mb-5 leading-tight"
+          style="font-size:clamp(1.75rem,3.5vw,2.75rem);font-weight:700;letter-spacing:-0.02em;color:var(--color-paper);">
+        2-Day ACT Boot Camp
+      </h2>
+      <p class="mb-8" style="font-size:0.95rem;line-height:1.7;color:rgba(237,234,224,0.65);max-width:42ch;">
+        An intensive, in-person session for rising juniors and seniors — testing strategy, a full-length practice test, and targeted review across every section. Hosted with Prosperity Prep.
+      </p>
+
+      <ul class="mb-8 space-y-2.5" style="font-size:0.85rem;color:rgba(237,234,224,0.8);">
+        <li class="flex justify-between border-t pt-2.5" style="border-color:rgba(255,255,255,0.12);">
+          <span style="color:rgba(237,234,224,0.5);">Dates</span>
+          <span style="font-weight:600;">July 1 &amp; 2, 2026 · 12–3:30 pm</span>
+        </li>
+        <li class="flex justify-between border-t pt-2.5" style="border-color:rgba(255,255,255,0.12);">
+          <span style="color:rgba(237,234,224,0.5);">Location</span>
+          <span style="font-weight:600;">Holland Library, Room A</span>
+        </li>
+        <li class="flex justify-between border-t pt-2.5" style="border-color:rgba(255,255,255,0.12);">
+          <span style="color:rgba(237,234,224,0.5);">Cost</span>
+          <span style="font-weight:600;">$75 (1-Day) · $150 (2-Day)</span>
+        </li>
+        <li class="flex justify-between border-t border-b py-2.5" style="border-color:rgba(255,255,255,0.12);">
+          <span style="color:rgba(237,234,224,0.5);">Register by</span>
+          <span class="text-red" style="font-weight:600;">June 24, 2026</span>
+        </li>
+      </ul>
+
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6p6M8kxBkAMXXFnbeLbF0FwymJUc-51aykzC8V1WD92SwkA/viewform"
+         target="_blank" rel="noopener"
+         class="bg-red hover:opacity-85 transition-opacity duration-200 inline-block px-8 py-3.5"
+         style="font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-paper);">
+        Register Now →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ ABOUT -->
+<section id="about" class="border-b border-rule">
+  <div class="px-5 lg:px-10 py-3 border-b border-rule">
+    <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--color-dim);">About</span>
+  </div>
+
+  <div class="px-5 lg:px-10 py-16 lg:py-24 grid lg:grid-cols-[1fr_320px] gap-12 lg:gap-20 max-w-screen-xl">
+
+    <!-- Prose -->
+    <div>
+      <p class="mb-3" style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">James Ingle</p>
+      <h2 class="mb-10 leading-tight"
+          style="font-family:var(--font-serif);font-style:italic;font-size:clamp(2rem,4.5vw,3.25rem);font-weight:400;max-width:22ch;">
+        Why work with me?
+      </h2>
+      <div class="space-y-5 max-w-[60ch]"
+           style="font-size:1.0625rem;line-height:1.8;color:color-mix(in srgb, var(--color-ink) 72%, var(--color-paper));">
+        <p>
+          Over three years of tutoring, I've worked with students from middle school through college, covering topics from the basics of pre-algebra and life science to college-level coursework. My approach always works towards helping students develop their own problem-solving instincts rather than memorizing a process. I focus on filling content gaps with intuitive understanding. 
+        </p>
+        <p>
+          On the test prep side, problems mostly arise from a misunderstanding on what the test is trying to find.
+        </p>
+        <p>
+          Most students have a handful of specific topics and question types that trip them up. My strategy is simply to find those issues and fix them. Before our first session, you'll send me a completed practice test and I'll build a plan around your gaps. From here, we'll continue the same cycle of identifying and fixing until you're ready to succeed.
+        </p>
+        <p style="color:var(--color-ink);font-weight:500;">
+          I can only work with a small number of students at a time, so reach out today!
+        </p>
+      </div>
+    </div>
+
+    <!-- Bio -->
+    <div class="lg:border-l lg:border-rule lg:pl-12 self-start lg:sticky lg:top-[76px]">
+      <!-- Profile photo — drop a square/portrait image at public/profile.jpg -->
+      <div class="mb-6 border border-rule overflow-hidden"
+           style="aspect-ratio:4/5;background:var(--color-rule);">
+        <img src="/profile.jpg" alt="James Ingle"
+             class="w-full h-full"
+             style="object-fit:cover;object-position:center;"
+             onerror="this.style.display='none'" />
+      </div>
+
+      <p class="mb-6" style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--color-dim);">
+        About Me
+      </p>
+      <div class="space-y-4" style="font-size:0.9rem;line-height:1.75;color:color-mix(in srgb, var(--color-ink) 72%, var(--color-paper));">
+        <p>
+          I grew up in Toledo, Ohio and graduated from St. John's Jesuit in 2026. I'm headed to MIT to study Nuclear Engineering in the fall.
+        </p>
+        <p>
+        Relevant coursework completed: AP Calculus BC, Multivariable Calculus, Differential Equations, Linear Algebra, AP Chemistry, AP Biology, Physics
+        </p>
+        <p>
+          I started ACE Instruction to help students reach their goals and provide a high-quality service to students who need it.
+        </p>
+      </div>
+      <div class="mt-8 pt-6 border-t border-rule flex flex-col gap-2">
+        <div class="flex justify-between" style="font-size:0.78rem;">
+          <span style="color:var(--color-dim);">ACT Score</span>
+          <span style="font-weight:600;">36 / 36</span>
+        </div>
+        <div class="flex justify-between" style="font-size:0.78rem;">
+          <span style="color:var(--color-dim);">Experience</span>
+          <span style="font-weight:600;">3+ years tutoring</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ LINKEDIN -->
+<section class="border-b border-rule">
+  <div class="px-5 lg:px-10 py-3 border-b border-rule flex items-center justify-between">
+    <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--color-dim);">Latest from LinkedIn</span>
+    <a href="https://www.linkedin.com/in/james-ingle/" target="_blank"
+       class="text-red hover:underline underline-offset-4 transition-colors"
+       style="font-size:0.62rem;letter-spacing:0.1em;">View profile →</a>
+  </div>
+  <div class="px-5 lg:px-10 py-16 lg:py-20 max-w-screen-xl">
+    <div class="flex flex-wrap gap-6 justify-center lg:justify-start">
+      <div style="width:min(504px, 100%);">
+        <iframe
+          src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7438991899308457984?collapsed=1"
+          height="628"
+          width="100%"
+          frameborder="0"
+          allowfullscreen
+          title="Embedded post"
+          style="border:1px solid var(--color-rule);display:block;">
+        </iframe>
+      </div>
+      <div class="hidden lg:block" style="width:min(504px, 100%);">
+        <iframe
+          src="https://www.linkedin.com/embed/feed/update/urn:li:share:7382494572142100480?collapsed=1"
+          height="670"
+          width="100%"
+          frameborder="0"
+          allowfullscreen
+          title="Embedded post"
+          style="border:1px solid var(--color-rule);display:block;">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ SERVICES -->
+<section id="services" class="border-b border-rule">
+  <div class="px-5 lg:px-10 py-3 border-b border-rule flex items-center justify-between">
+    <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--color-dim);">Services &amp; Pricing</span>
+    <span style="font-size:0.62rem;letter-spacing:0.1em;color:var(--color-dim);">Online &amp; in-person available</span>
+  </div>
+
+  <!-- Service rows -->
+  <div class="px-5 lg:px-10 max-w-screen-xl">
+
+    <!-- Row 1 -->
+    <div class="border-b border-rule py-10 lg:py-12 grid lg:grid-cols-[60px_1fr_160px] gap-x-10 gap-y-4 items-start">
+      <div class="text-red font-bold" style="font-size:0.7rem;letter-spacing:0.15em;padding-top:0.35em;">01</div>
+      <div>
+        <h3 class="mb-3" style="font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;letter-spacing:-0.02em;line-height:1.1;">
+          ACT &amp; SAT Test Prep
+        </h3>
+        <p class="mb-5" style="font-size:0.9rem;line-height:1.7;max-width:52ch;color:color-mix(in srgb,var(--color-ink) 65%,var(--color-paper));">
+          Diagnostic → strategy → targeted practice. Official ACT books provided to each student. In-person or online available. Single-section help available for $80/hr.
+        </p>
+        <ul class="flex flex-wrap gap-x-6 gap-y-1.5"
+            style="font-size:0.75rem;color:var(--color-dim);letter-spacing:0.02em;">
+          <li>Full diagnostic</li>
+          <li>Section strategy</li>
+          <li>Timed practice</li>
+          <li>Between-session resources</li>
+        </ul>
+      </div>
+      <div class="lg:text-right">
+        <div style="font-size:1.9rem;font-weight:700;letter-spacing:-0.02em;line-height:1;">$125</div>
+        <div style="font-size:0.7rem;letter-spacing:0.08em;color:var(--color-dim);margin-top:2px;">per 90-minute session</div>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="border-b border-rule py-10 lg:py-12 grid lg:grid-cols-[60px_1fr_160px] gap-x-10 gap-y-4 items-start">
+      <div class="text-red font-bold" style="font-size:0.7rem;letter-spacing:0.15em;padding-top:0.35em;">02</div>
+      <div>
+        <h3 class="mb-3" style="font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;letter-spacing:-0.02em;line-height:1.1;">
+          Math &amp; Science
+        </h3>
+        <p class="mb-5" style="font-size:0.9rem;line-height:1.7;max-width:52ch;color:color-mix(in srgb,var(--color-ink) 65%,var(--color-paper));">
+          Pre-algebra through AP Calculus, Differential Equations and Linear Algebra. Physics, Chemistry, Biology, and just about anything else. In-person or online available.
+        </p>
+        <ul class="flex flex-wrap gap-x-6 gap-y-1.5"
+            style="font-size:0.75rem;color:var(--color-dim);letter-spacing:0.02em;">
+          <li>Pre-calc &amp; Calculus BC</li>
+          <li>Differential Equations</li>
+          <li>Linear Algebra</li>
+          <li>Physics · Chemistry · Biology</li>
+        </ul>
+      </div>
+      <div class="lg:text-right">
+        <div style="font-size:1.9rem;font-weight:700;letter-spacing:-0.02em;line-height:1;">$80-100</div>
+        <div style="font-size:0.7rem;letter-spacing:0.08em;color:var(--color-dim);margin-top:2px;">per hour (depending on complexity of topic)</div>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ APPLY -->
+<section id="apply" class="border-b border-rule">
+  <div class="px-5 lg:px-10 py-3 border-b border-rule">
+    <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--color-dim);">Apply</span>
+  </div>
+
+  <div class="px-5 lg:px-10 py-16 lg:py-24 grid lg:grid-cols-[280px_1fr] gap-12 lg:gap-20 max-w-screen-xl">
+
+    <!-- Left: context -->
+    <div class="lg:sticky lg:top-[76px] lg:self-start">
+      <h2 class="mb-5 leading-tight"
+          style="font-family:var(--font-serif);font-style:italic;font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:400;">
+        Work with me
+      </h2>
+      <p class="mb-10" style="font-size:0.875rem;line-height:1.75;color:var(--color-dim);max-width:28ch;">
+       Expect a response within a couple of hours.
+      </p>
+      <ol class="space-y-5">
+        <li class="flex gap-4 items-start">
+          <span class="text-red flex-shrink-0 font-bold"
+                style="font-size:0.65rem;letter-spacing:0.12em;margin-top:0.15em;">01</span>
+          <div>
+            <div style="font-size:0.875rem;font-weight:600;margin-bottom:2px;">Apply</div>
+            <div style="font-size:0.78rem;color:var(--color-dim);">Submit this form with your goals</div>
+          </div>
+        </li>
+        <li class="flex gap-4 items-start">
+          <span class="text-red flex-shrink-0 font-bold"
+                style="font-size:0.65rem;letter-spacing:0.12em;margin-top:0.15em;">02</span>
+          <div>
+            <div style="font-size:0.875rem;font-weight:600;margin-bottom:2px;">Intro call</div>
+            <div style="font-size:0.78rem;color:var(--color-dim);">60 min to see if we're a good fit (free)</div>
+          </div>
+        </li>
+        <li class="flex gap-4 items-start">
+          <span class="text-red flex-shrink-0 font-bold"
+                style="font-size:0.65rem;letter-spacing:0.12em;margin-top:0.15em;">03</span>
+          <div>
+            <div style="font-size:0.875rem;font-weight:600;margin-bottom:2px;">Get started</div>
+            <div style="font-size:0.78rem;color:var(--color-dim);">First session within a week</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Right: form -->
+    <div>
+      <form id="apply-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+        <input type="hidden" name="access_key" value="f2683d38-203e-4b7a-9588-cdccf7c6a9e8" />
+        <input type="hidden" name="subject"    value="New Tutoring Application — James Ingle" />
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none;" />
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block mb-1.5" for="f-name"
+                   style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+              Name <span class="text-red">*</span>
+            </label>
+            <input type="text" id="f-name" name="name" required autocomplete="name"
+              class="w-full border border-rule bg-paper text-ink px-3.5 py-3 transition-colors duration-150 hover:border-ink/40"
+              style="font-size:0.9rem;" />
+          </div>
+          <div>
+            <label class="block mb-1.5" for="f-email"
+                   style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+              Email <span class="text-red">*</span>
+            </label>
+            <input type="email" id="f-email" name="email" required autocomplete="email"
+              class="w-full border border-rule bg-paper text-ink px-3.5 py-3 transition-colors duration-150 hover:border-ink/40"
+              style="font-size:0.9rem;" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block mb-1.5" for="f-grade"
+                   style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+              Grade <span class="text-red">*</span>
+            </label>
+            <div class="relative">
+              <select id="f-grade" name="grade" required
+                class="w-full border border-rule bg-paper text-ink px-3.5 py-3 appearance-none transition-colors duration-150 hover:border-ink/40"
+                style="font-size:0.9rem;">
+                <option value="" disabled selected></option>
+                <option>8th Grade</option>
+                <option>9th Grade</option>
+                <option>10th Grade</option>
+                <option>11th Grade</option>
+                <option>12th Grade</option>
+                <option>College</option>
+              </select>
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-dim" style="font-size:0.65rem;">▾</span>
+            </div>
+          </div>
+          <div>
+            <label class="block mb-1.5" for="f-service"
+                   style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+              Interest <span class="text-red">*</span>
+            </label>
+            <div class="relative">
+              <select id="f-service" name="service" required
+                class="w-full border border-rule bg-paper text-ink px-3.5 py-3 appearance-none transition-colors duration-150 hover:border-ink/40"
+                style="font-size:0.9rem;">
+                <option value="" disabled selected></option>
+                <option>ACT / SAT Test Prep</option>
+                <option>Math Tutoring</option>
+                <option>Comprehensive, all-subject help</option>
+                <option>Not sure yet</option>
+              </select>
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-dim" style="font-size:0.65rem;">▾</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="block mb-1.5" for="f-goals"
+                 style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+            Goals <span class="text-red">*</span>
+          </label>
+          <textarea id="f-goals" name="goals" rows="5" required
+            placeholder="Target score, college list, subject you're struggling with (whatever's relevant)."
+            class="w-full border border-rule bg-paper text-ink px-3.5 py-3 resize-none transition-colors duration-150 hover:border-ink/40 placeholder:text-dim/60"
+            style="font-size:0.9rem;"></textarea>
+        </div>
+
+        <div>
+          <label class="block mb-1.5" for="f-avail"
+                 style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
+            Availability
+            <span class="text-dim/60 normal-case tracking-normal ml-1" style="letter-spacing:0;font-size:0.65rem;">(optional)</span>
+          </label>
+          <input type="text" id="f-avail" name="availability"
+            placeholder="e.g., Weekday evenings, weekend mornings"
+            class="w-full border border-rule bg-paper text-ink px-3.5 py-3 transition-colors duration-150 hover:border-ink/40 placeholder:text-dim/60"
+            style="font-size:0.9rem;" />
+        </div>
+
+        <button id="submit-btn" type="submit"
+          class="w-full bg-ink text-paper hover:bg-red transition-colors duration-200 py-3.5 disabled:opacity-40 disabled:cursor-not-allowed"
+          style="font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;">
+          Submit Application
+        </button>
+
+        <p class="text-dim text-center" style="font-size:0.72rem;">
+          I typically respond within 24 hours.
+        </p>
+      </form>
+
+      <!-- Success -->
+      <div id="form-success" class="hidden py-20 border-t border-rule">
+        <p class="mb-4" style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--color-dim);">
+          Application received
+        </p>
+        <h3 class="mb-3 leading-tight"
+            style="font-family:var(--font-serif);font-style:italic;font-size:2.5rem;font-weight:400;">
+          Got it — thank you.
+        </h3>
+        <p style="font-size:0.9rem;color:var(--color-dim);">
+          I'll be in touch within 24 hours to set up a quick intro call.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ FOOTER -->
+<footer id="contact" class="px-5 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4 border-t border-rule">
+
+  <div class="flex flex-wrap items-center gap-x-6 gap-y-1" style="font-size:0.78rem;">
+    <span class="text-dim">Academic Tutoring &amp; Test Prep</span>
+    <a href="mailto:jingle@mit.edu"
+       class="text-red hover:underline underline-offset-4 transition-colors">
+      jingle@mit.edu
+    </a>
+    <a href="tel:+15672844828"
+       class="text-red hover:underline underline-offset-4 transition-colors">
+      (567) 284-4828
+    </a>
+  </div>
+
+  <img src="/ace-logo.png" alt="ACE Instruction" style="height:56px;width:auto;opacity:0.85;" />
+
+</footer>
+
+<script>
+  const form      = document.getElementById('apply-form')  as HTMLFormElement  | null;
+  const success   = document.getElementById('form-success');
+  const submitBtn = document.getElementById('submit-btn')   as HTMLButtonElement | null;
+
+  if (form && success && submitBtn) {
+    form.addEventListener('submit', async (e: Event) => {
+      e.preventDefault();
+      submitBtn.textContent = 'Sending…';
+      submitBtn.disabled    = true;
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: new FormData(form),
+        });
+        if (res.ok) {
+          form.style.display = 'none';
+          success.classList.remove('hidden');
+          success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } else {
+          submitBtn.textContent = 'Something went wrong — try again';
+          submitBtn.disabled    = false;
+        }
+      } catch {
+        submitBtn.textContent = 'Something went wrong — try again';
+        submitBtn.disabled    = false;
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
