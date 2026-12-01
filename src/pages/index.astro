@@ -27,16 +27,14 @@ import '../styles/global.css';
   <meta property="og:title" content="ACE Instruction | ACT Prep & Math Tutoring in Toledo, OH" />
   <meta property="og:description" content="One-on-one ACT prep and math &amp; science tutoring from James Ingle — a perfect-36 ACT scorer and MIT student. In-person in the Toledo, OH area or online." />
   <meta property="og:url" content="https://aceinstruction.com/" />
-  <meta property="og:image" content="https://aceinstruction.com/bootcamp-flyer.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="600" />
+  <meta property="og:image" content="https://aceinstruction.com/ace-logo.png" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="ACE Instruction | ACT Prep & Math Tutoring in Toledo, OH" />
   <meta name="twitter:description" content="One-on-one ACT prep and math &amp; science tutoring from James Ingle — a perfect-36 ACT scorer and MIT student. In-person in Toledo, OH or online." />
-  <meta name="twitter:image" content="https://aceinstruction.com/bootcamp-flyer.png" />
+  <meta name="twitter:image" content="https://aceinstruction.com/ace-logo.png" />
 
   <!-- Structured data: the business -->
   <script type="application/ld+json" set:html={JSON.stringify({
@@ -47,7 +45,6 @@ import '../styles/global.css';
     "logo": "https://aceinstruction.com/ace-logo.png",
     "description": "Academic tutoring and ACT/SAT test prep by James Ingle — a perfect-36 ACT scorer and MIT student. Serving the Toledo, OH area in person and students everywhere online.",
     "email": "jingle@mit.edu",
-    "telephone": "+1-567-284-4828",
     "areaServed": [
       { "@type": "City", "name": "Toledo", "containedInPlace": { "@type": "State", "name": "Ohio" } },
       { "@type": "City", "name": "Holland", "containedInPlace": { "@type": "State", "name": "Ohio" } }
@@ -62,39 +59,6 @@ import '../styles/global.css';
     "sameAs": ["https://www.linkedin.com/in/james-ingle/"]
   })} />
 
-  <!-- Structured data: the ACT Boot Camp event -->
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "2-Day ACT Boot Camp",
-    "description": "An intensive, in-person ACT boot camp for rising juniors and seniors — testing strategy, a full-length practice test, and targeted review across every section. Hosted with Prosperity Prep.",
-    "startDate": "2026-07-01T12:00:00-04:00",
-    "endDate": "2026-07-02T15:30:00-04:00",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Holland Library, Room A",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1032 S. McCord Road",
-        "addressLocality": "Holland",
-        "addressRegion": "OH",
-        "postalCode": "43528",
-        "addressCountry": "US"
-      }
-    },
-    "organizer": { "@type": "Organization", "name": "ACE Instruction", "url": "https://aceinstruction.com/" },
-    "offers": {
-      "@type": "Offer",
-      "price": "75",
-      "priceCurrency": "USD",
-      "description": "$75 per day (1-Day) or $150 (2-Day)",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf6p6M8kxBkAMXXFnbeLbF0FwymJUc-51aykzC8V1WD92SwkA/viewform",
-      "availability": "https://schema.org/InStock",
-      "validThrough": "2026-06-24"
-    }
-  })} />
 </head>
 
 <body class="bg-paper text-ink" style="font-family:var(--font-sans);">
@@ -109,7 +73,6 @@ import '../styles/global.css';
 
     <div class="hidden md:flex items-center gap-8"
          style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-dim);">
-      <a href="#bootcamp" class="text-red hover:opacity-70 transition-opacity">Boot Camp</a>
       <a href="#about"    class="hover:text-ink transition-colors">About</a>
       <a href="#services" class="hover:text-ink transition-colors">Services</a>
       <a href="#apply"    class="hover:text-ink transition-colors">Apply</a>
@@ -189,65 +152,6 @@ import '../styles/global.css';
       </div>
 
     </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════ FEATURED EVENT -->
-<section id="bootcamp" class="border-b border-rule" style="background:var(--color-ink);">
-  <div class="px-5 lg:px-10 py-3 border-b flex items-center justify-between"
-       style="border-color:rgba(255,255,255,0.12);">
-    <span style="font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(237,234,224,0.55);">Upcoming Event</span>
-    <span class="text-red" style="font-size:0.62rem;letter-spacing:0.1em;font-weight:700;text-transform:uppercase;">Registration open</span>
-  </div>
-
-  <div class="px-5 lg:px-10 py-12 lg:py-16 grid lg:grid-cols-[1.4fr_1fr] gap-10 lg:gap-16 items-center max-w-screen-xl">
-
-    <!-- Flyer -->
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6p6M8kxBkAMXXFnbeLbF0FwymJUc-51aykzC8V1WD92SwkA/viewform"
-       target="_blank" rel="noopener"
-       class="block hover:opacity-95 transition-opacity duration-200">
-      <img src="/bootcamp-flyer.png" alt="2-Day ACT Boot Camp — July 1 & 2, 2026, Holland Library"
-           class="w-full h-auto"
-           style="border:1px solid rgba(255,255,255,0.12);" />
-    </a>
-
-    <!-- Detail / CTA -->
-    <div>
-      <h2 class="mb-5 leading-tight"
-          style="font-size:clamp(1.75rem,3.5vw,2.75rem);font-weight:700;letter-spacing:-0.02em;color:var(--color-paper);">
-        2-Day ACT Boot Camp
-      </h2>
-      <p class="mb-8" style="font-size:0.95rem;line-height:1.7;color:rgba(237,234,224,0.65);max-width:42ch;">
-        An intensive, in-person session for rising juniors and seniors — testing strategy, a full-length practice test, and targeted review across every section. Hosted with Prosperity Prep.
-      </p>
-
-      <ul class="mb-8 space-y-2.5" style="font-size:0.85rem;color:rgba(237,234,224,0.8);">
-        <li class="flex justify-between border-t pt-2.5" style="border-color:rgba(255,255,255,0.12);">
-          <span style="color:rgba(237,234,224,0.5);">Dates</span>
-          <span style="font-weight:600;">July 1 &amp; 2, 2026 · 12–3:30 pm</span>
-        </li>
-        <li class="flex justify-between border-t pt-2.5" style="border-color:rgba(255,255,255,0.12);">
-          <span style="color:rgba(237,234,224,0.5);">Location</span>
-          <span style="font-weight:600;">Holland Library, Room A</span>
-        </li>
-        <li class="flex justify-between border-t pt-2.5" style="border-color:rgba(255,255,255,0.12);">
-          <span style="color:rgba(237,234,224,0.5);">Cost</span>
-          <span style="font-weight:600;">$75 (1-Day) · $150 (2-Day)</span>
-        </li>
-        <li class="flex justify-between border-t border-b py-2.5" style="border-color:rgba(255,255,255,0.12);">
-          <span style="color:rgba(237,234,224,0.5);">Register by</span>
-          <span class="text-red" style="font-weight:600;">June 24, 2026</span>
-        </li>
-      </ul>
-
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6p6M8kxBkAMXXFnbeLbF0FwymJUc-51aykzC8V1WD92SwkA/viewform"
-         target="_blank" rel="noopener"
-         class="bg-red hover:opacity-85 transition-opacity duration-200 inline-block px-8 py-3.5"
-         style="font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-paper);">
-        Register Now →
-      </a>
-    </div>
-
   </div>
 </section>
 
@@ -595,10 +499,6 @@ import '../styles/global.css';
     <a href="mailto:jingle@mit.edu"
        class="text-red hover:underline underline-offset-4 transition-colors">
       jingle@mit.edu
-    </a>
-    <a href="tel:+15672844828"
-       class="text-red hover:underline underline-offset-4 transition-colors">
-      (567) 284-4828
     </a>
   </div>
 

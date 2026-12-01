@@ -29,7 +29,7 @@ npm run deploy      # build, then wrangler deploy
 ```
 src/
   pages/
-    index.astro   # home: hero, bootcamp event, about, services, apply form
+    index.astro   # home: hero, about, services, apply form
     about.astro   # long-form bio + credentials
   styles/
     global.css    # design tokens (color, type) + Tailwind entry
